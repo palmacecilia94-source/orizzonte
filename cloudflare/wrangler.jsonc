@@ -1,4 +1,9 @@
 {
+  "keep_vars": true,
+  "vars": {
+    "GITHUB_OWNER": "palmacecilia94-source",
+    "GITHUB_REPO": "orizzonte-dati"
+  },
   "name": "orizzonte-privato",
   "main": "worker.js",
   "compatibility_date": "2026-12-04",
